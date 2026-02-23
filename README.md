@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
   <br />
     <a href="https://youtu.be/IxqC6I0U64s" target="_blank">
@@ -249,3 +250,6 @@ And if you're hungry for more than just a course and want to understand how we l
 </a>
 
 #
+=======
+# Figma-Clone
+>>>>>>> 79804b4d1b66a9af360f58c788a803f31e006d76
